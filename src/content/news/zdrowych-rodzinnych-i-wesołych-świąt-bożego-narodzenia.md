@@ -5,7 +5,7 @@ publishedAt: 2026-12-15
 updatedAt: ''
 author: ''
 tags: []
-heroImageUrl: ''
+heroImageUrl: /src/assets/news/Blue Simple Merry Christmas Card.jpg
 heroImageAlt: ''
 youtubeId: ''
 relatedCourses: []
