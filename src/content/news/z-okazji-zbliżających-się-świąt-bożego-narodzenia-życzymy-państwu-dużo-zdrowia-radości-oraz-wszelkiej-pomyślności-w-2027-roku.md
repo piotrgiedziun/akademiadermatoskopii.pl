@@ -13,4 +13,4 @@ draft: false
 seo: null
 ---
 
-Z okazji zbliżających się Świąt Bożego Narodzenia życzymy Państwu dużo zdrowia, radości oraz wszelkiej pomyślności w 2027 roku!
+![](/src/assets/news/Blue%20Simple%20Merry%20Christmas%20Card.png)
